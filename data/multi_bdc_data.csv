@@ -1,0 +1,761 @@
+Company_Name,Sector,Lender,Entry_Year,Interest_Rate_Pct,Entry_Cost_MM,Exit_Fair_Value_MM,Implied_MOIC,Status
+Actfy Buyer,Software,Ares,2024,9.36,57.0,57.0,1.00,Performing
+Activate Holdings,Software,Ares,2023,9.58,42.5,42.5,1.00,Performing
+AI Titan Parent,Software,Ares,2024,9.06,7.8,7.7,0.99,Performing
+Banyan Software,Software,Ares,2023,11.71,10.4,10.4,1.00,Performing
+BCPE Pequod Buyer,Software,Ares,2024,9.34,31.2,31.2,1.00,Performing
+Cloud Software Group,Software,Ares,2022,8.08,3.5,3.5,1.00,Performing
+Cority Software,Software,Ares,2019,9.59,6.2,6.1,0.98,Performing
+Diligent Corporation,Software,Ares,2024,10.09,23.5,23.5,1.00,Performing
+DriveCentric,Software,Ares,2024,9.27,12.1,12.0,0.99,Performing
+Echo Purchaser,Software,Ares,2023,9.86,10.7,10.4,0.97,Performing
+eResearch Technology,Healthcare Tech,Ares,2023,8.36,1.0,1.0,1.00,Performing
+ESHA Research,Software,Ares,2022,10.01,0.9,0.9,1.00,Performing
+Help/Systems (Fortra),Software,Ares,2019,8.62,1.7,1.5,0.88,Underperforming
+Huskies Parent (Insurity),Software,Ares,2021,9.96,59.1,58.0,0.98,Performing
+Hyland Software,Software,Ares,2024,10.02,5.2,5.1,0.98,Performing
+Mimecast,Software,Ares,2022,9.36,68.5,68.5,1.00,Performing
+Ministry Brands,Software,Ares,2021,9.96,39.0,38.2,0.98,Performing
+PDDS HoldCo,Software,Ares,2022,11.98,0.2,0.2,1.00,Performing
+PDI TA Holdings,Software,Ares,2024,10.09,6.6,6.6,1.00,Performing
+Performance Guaranty,Software,Ares,2024,9.86,6.8,6.8,1.00,Performing
+Project Alpha (Qlik),Software,Ares,2016,0.00,7.4,19.1,2.58,Exit (Equity)
+Project Essential,Software,Ares,2021,10.91,37.8,35.5,0.94,Underperforming
+Project Potter,Software,Ares,2024,9.86,6.8,6.8,1.00,Performing
+Regent Education,Software,Ares,2016,0.00,5.4,0.0,0.00,Write-off
+Relativity ODA,Software,Ares,2024,8.86,6.6,6.6,1.00,Performing
+Revalize,Software,Ares,2022,10.49,0.7,0.6,0.86,Underperforming
+RMS HoldCo,Software,Ares,2021,9.36,14.4,14.0,0.97,Performing
+Storable,Software,Ares,2021,11.11,42.8,42.8,1.00,Performing
+Sundance Group,Software,Ares,2024,9.08,26.4,26.4,1.00,Performing
+Superman Holdings,Software,Ares,2024,10.08,28.2,27.8,0.99,Performing
+WebPT,Healthcare Tech,Ares,2019,10.86,0.1,0.1,1.00,Performing
+Wellington Bidco,Software,Ares,2024,9.33,60.9,60.9,1.00,Performing
+ADG Dental,Healthcare,Ares,2016,11.58,15.5,15.5,1.00,Performing
+Advarra Holdings,Healthcare,Ares,2022,8.86,4.0,4.0,1.00,Performing
+Aerin Medical,Healthcare,Ares,2022,11.06,22.0,21.3,0.97,Performing
+AthenaHealth,Healthcare,Ares,2022,9.08,112.6,112.6,1.00,Performing
+BAART Programs,Healthcare,Ares,2022,9.59,5.9,5.6,0.95,Underperforming
+Center for Autism,Healthcare,Ares,2018,11.50,6.8,0.0,0.00,Write-off
+Color Intermediate,Healthcare,Ares,2024,10.02,2.6,2.6,1.00,Performing
+Comprehensive EyeCare,Healthcare,Ares,2018,12.11,0.3,0.3,1.00,Performing
+Convey Health,Healthcare,Ares,2019,10.70,2.7,2.3,0.85,Underperforming
+Crown CT Parent,Healthcare,Ares,2022,15.11,110.6,110.6,1.00,Performing
+Evolent Health,Healthcare,Ares,2023,10.48,3.8,4.0,1.05,Performing
+GHX Ultimate,Healthcare,Ares,2024,9.08,243.5,241.1,0.99,Performing
+Global Medical Response,Healthcare,Ares,2022,9.86,41.3,41.3,1.00,Performing
+HealthEdge Software,Healthcare,Ares,2021,11.71,95.5,95.5,1.00,Performing
+Honor Technology,Healthcare,Ares,2023,15.46,27.2,26.6,0.98,Performing
+Next Holdco,Healthcare,Ares,2023,10.27,6.5,6.5,1.00,Performing
+NMN Holdings,Healthcare,Ares,2024,8.86,247.0,244.5,0.99,Performing
+Nomi Health,Healthcare,Ares,2023,12.84,11.4,11.3,0.99,Performing
+NSPC Intermediate,Healthcare,Ares,2023,0.00,1.2,0.0,0.00,Write-off
+RTI Surgical,Healthcare,Ares,2020,11.21,11.6,11.6,1.00,Performing
+SM Wellness (Breast Cancer),Healthcare,Ares,2023,12.86,9.3,9.3,1.00,Performing
+Therapy Brands,Healthcare,Ares,2021,11.22,29.1,26.2,0.90,Underperforming
+U.S. Anesthesia Partners,Healthcare,Ares,2021,12.17,147.8,147.8,1.00,Performing
+Aduro Advisors,Financial Svcs,Ares,2024,9.36,8.3,8.2,0.99,Performing
+AQ Sage Buyer,Financial Svcs,Ares,2022,10.48,3.6,3.4,0.94,Underperforming
+BCC Blueprint,Financial Svcs,Ares,2021,11.25,0.2,0.2,1.00,Performing
+Endeavor Bidco,Financial Svcs,Ares,2024,8.58,6.1,6.0,0.98,Performing
+EP Wealth,Financial Svcs,Ares,2020,8.83,0.6,0.6,1.00,Performing
+GTCR F Buyer,Financial Svcs,Ares,2024,9.33,2.9,2.9,1.00,Performing
+PCIA SPV-3,Financial Svcs,Ares,2023,9.64,6.9,6.9,1.00,Performing
+PCS MidCo,Financial Svcs,Ares,2024,10.12,8.5,8.5,1.00,Performing
+Perigon Wealth,Financial Svcs,Ares,2024,9.34,3.2,3.2,1.00,Performing
+The Ultimus Group,Financial Svcs,Ares,2024,9.68,20.7,20.7,1.00,Performing
+Waverly Advisors,Financial Svcs,Ares,2022,9.98,0.7,0.7,1.00,Performing
+Aldinger Company,Commercial Svcs,Ares,2024,9.61,32.0,31.7,0.99,Performing
+AMCP Clean,Commercial Svcs,Ares,2024,9.08,10.3,10.3,1.00,Performing
+Compex Legal,Commercial Svcs,Ares,2022,10.11,1.8,1.8,1.00,Performing
+Dorado Bidco,Commercial Svcs,Ares,2024,9.08,6.8,6.7,0.99,Performing
+Accession Risk Mgmt,Insurance,Ares,2019,11.03,38.0,37.2,0.98,Performing
+Acrisure,Insurance,Ares,2023,9.89,0.2,0.2,1.00,Performing
+Alera Group,Insurance,Ares,2021,11.46,46.5,46.5,1.00,Performing
+Amynta Agency,Insurance,Ares,2022,11.45,42.8,42.8,1.00,Performing
+Foundation Risk Partners,Insurance,Ares,2021,9.58,78.6,78.6,1.00,Performing
+Galway Borrower,Insurance,Ares,2024,9.33,6.5,6.5,1.00,Performing
+Higginbotham Insurance,Insurance,Ares,2023,10.96,3.6,3.5,0.97,Performing
+High Street Buyer,Insurance,Ares,2021,11.25,22.6,22.6,1.00,Performing
+OakBridge Insurance,Insurance,Ares,2023,10.23,8.8,8.8,1.00,Performing
+Patriot Growth Insurance,Insurance,Ares,2021,9.46,19.6,19.6,1.00,Performing
+SageSure Holdings,Insurance,Ares,2022,11.36,19.9,34.5,1.73,Performing
+SCM Insurance Services,Insurance,Ares,2022,11.70,0.1,0.1,1.00,Performing
+SelectQuote,Insurance,Ares,2019,14.96,22.0,20.3,0.92,Underperforming
+SG Acquisition,Insurance,Ares,2023,10.98,10.8,10.8,1.00,Performing
+THG Acquisition,Insurance,Ares,2024,9.11,143.4,141.9,0.99,Performing
+Truist Insurance,Insurance,Ares,2023,7.08,11.8,11.9,1.01,Performing
+DecoPac,Consumer,Ares,2021,9.86,171.8,171.8,1.00,Performing
+Display Holding (Fastsigns),Consumer,Ares,2019,10.46,15.4,15.4,1.00,Performing
+Mavis Tire Express,Consumer,Ares,2021,7.60,18.4,18.4,1.00,Performing
+McKenzie Creative,Consumer,Ares,2014,11.21,84.5,84.5,1.00,Performing
+Monolith Brands,Consumer,Ares,2023,12.25,48.6,48.6,1.00,Performing
+Royal Borrower,Consumer,Ares,2024,9.77,20.9,20.6,0.99,Performing
+SCIH Salt Holdings,Consumer,Ares,2020,8.03,4.1,4.1,1.00,Performing
+SFE Intermediate,Consumer,Ares,2017,10.48,6.0,6.0,1.00,Performing
+Shur-Co Acquisition,Consumer,Ares,2021,10.68,38.4,38.4,1.00,Performing
+Sylvan Learning,Consumer,Ares,2021,12.00,25.0,25.0,1.00,Performing
+Shoes For Crews,Consumer,Ares,2017,0.00,119.0,0.0,0.00,Write-off
+Totes Isotoner,Consumer,Ares,2019,11.47,2.2,2.1,0.95,Underperforming
+Varsity Brands,Consumer,Ares,2018,15.72,146.3,146.3,1.00,Performing
+ADF Capital (Restaurant),Consumer Svcs,Ares,2016,11.50,12.6,0.0,0.00,Write-off
+Aimbridge Acquisition,Consumer Svcs,Ares,2019,15.02,22.5,4.5,0.20,Distressed
+American Residential Svcs,Consumer Svcs,Ares,2020,12.97,11.6,11.6,1.00,Performing
+Davidson Hotel,Consumer Svcs,Ares,2024,9.36,8.2,8.1,0.99,Performing
+Equinox Holdings,Consumer Svcs,Ares,2024,12.58,44.3,44.3,1.00,Performing
+Helios Service Partners,Consumer Svcs,Ares,2023,9.60,5.9,5.9,1.00,Performing
+IFH Franchisee,Consumer Svcs,Ares,2024,10.12,55.3,54.5,0.99,Performing
+Infinity Home Services,Consumer Svcs,Ares,2021,10.23,26.5,26.5,1.00,Performing
+North Haven Fairway,Consumer Svcs,Ares,2022,10.94,17.7,17.7,1.00,Performing
+Northwinds Holding,Consumer Svcs,Ares,2023,9.96,27.1,27.1,1.00,Performing
+OTG Management,Consumer Svcs,Ares,2016,15.00,25.3,2.0,0.08,Distressed
+Redwood Services,Consumer Svcs,Ares,2022,10.98,5.0,5.0,1.00,Performing
+Vertex Service Partners,Consumer Svcs,Ares,2023,10.13,15.2,15.2,1.00,Performing
+Wrench Group,Consumer Svcs,Ares,2024,8.59,0.1,0.1,1.00,Performing
+YE Brands,Consumer Svcs,Ares,2021,10.36,7.3,7.3,1.00,Performing
+GNZ Energy,Energy,Ares,2022,10.60,27.2,27.2,1.00,Performing
+HighPeak Energy,Energy,Ares,2023,11.98,82.7,82.7,1.00,Performing
+Murchison Holdings,Energy,Ares,2022,8.00,41.0,6.7,0.16,Distressed
+Offen Inc,Energy,Ares,2024,9.47,3.2,3.2,1.00,Performing
+Ferrellgas,Energy,Ares,2021,8.96,64.2,64.8,1.01,Performing
+Opal Fuels,Energy,Ares,2022,10.23,46.5,46.5,1.00,Performing
+PosiGen,Energy,Ares,2021,0.00,1.1,0.0,0.00,Write-off
+Potomac Intermediate,Energy,Ares,2021,0.00,185.7,75.2,0.40,Distressed
+Riverview Power,Energy,Ares,2021,14.50,32.5,32.5,1.00,Performing
+Sunrun Atlas,Energy,Ares,2019,10.00,81.2,78.8,0.97,Performing
+Apex Clean Energy,Energy,Ares,2021,9.00,33.1,4.5,0.14,Distressed
+Aduro Advisors,Financial Svcs,Ares,2024,9.36,8.3,8.2,0.99,Performing
+AQ Sage Buyer,Financial Svcs,Ares,2022,10.48,3.6,3.4,0.94,Underperforming
+BCC Blueprint,Financial Svcs,Ares,2021,11.25,0.2,0.2,1.00,Performing
+Cliffwater LLC,Financial Svcs,Ares,2023,11.36,4.1,4.0,0.98,Performing
+Convera International,Financial Svcs,Ares,2022,11.50,0.1,0.1,1.00,Performing
+Corient Holdings,Financial Svcs,Ares,2024,9.41,7.6,7.6,1.00,Performing
+CST Buyer Company,Financial Svcs,Ares,2021,9.46,0.5,0.5,1.00,Performing
+Endeavor Bidco,Financial Svcs,Ares,2024,8.58,6.1,6.0,0.98,Performing
+EP Wealth Advisors,Financial Svcs,Ares,2020,8.83,0.6,0.6,1.00,Performing
+GTCR F Buyer,Financial Svcs,Ares,2024,9.33,2.9,2.9,1.00,Performing
+Hightower Holdings,Financial Svcs,Ares,2021,9.94,0.5,0.5,1.00,Performing
+KBRA Holdings,Financial Svcs,Ares,2022,9.72,1.7,1.7,1.00,Performing
+Lasker (Wealth Mgmt),Financial Svcs,Ares,2023,10.46,3.9,3.9,1.00,Performing
+Lido Advisors,Financial Svcs,Ares,2021,11.48,0.6,0.6,1.00,Performing
+Mercer Advisors,Financial Svcs,Ares,2019,10.45,4.1,4.1,1.00,Performing
+Monica Holdco,Financial Svcs,Ares,2021,12.28,3.6,3.6,1.00,Performing
+PCIA SPV-3,Financial Svcs,Ares,2023,9.64,6.9,6.9,1.00,Performing
+PCS MidCo,Financial Svcs,Ares,2024,10.12,8.5,8.5,1.00,Performing
+Perigon Wealth,Financial Svcs,Ares,2024,9.34,3.2,3.2,1.00,Performing
+R&T Deposit Solutions,Financial Svcs,Ares,2021,9.60,0.2,0.2,1.00,Performing
+SCIO (Financial),Financial Svcs,Ares,2023,10.01,5.0,5.0,1.00,Performing
+The Ultimus Group,Financial Svcs,Ares,2024,9.68,20.7,20.7,1.00,Performing
+Waverly Advisors,Financial Svcs,Ares,2022,9.98,0.7,0.7,1.00,Performing
+Airx Climate Solutions,Capital Goods,Ares,2023,10.18,9.8,9.8,1.00,Performing
+Aldinger Company,Capital Goods,Ares,2024,9.61,32.0,31.7,0.99,Performing
+Align Precision,Capital Goods,Ares,2022,10.46,0.3,0.3,1.00,Performing
+AMCP Clean Acquisition,Commercial Svcs,Ares,2024,9.08,10.3,10.3,1.00,Performing
+Applied Technical Svcs,Commercial Svcs,Ares,2022,13.25,2.1,2.1,1.00,Performing
+Argenbright Holdings,Commercial Svcs,Ares,2022,10.87,0.6,0.6,1.00,Performing
+Belfor Holdings,Commercial Svcs,Ares,2019,10.10,5.1,5.1,1.00,Performing
+Brand Industrial,Commercial Svcs,Ares,2017,10.96,27.6,27.6,1.00,Performing
+Capstone Logistics,Commercial Svcs,Ares,2020,10.21,60.2,60.2,1.00,Performing
+CB Tech (Water),Capital Goods,Ares,2021,10.84,0.2,0.2,1.00,Performing
+Compex Legal,Commercial Svcs,Ares,2022,10.11,1.8,1.8,1.00,Performing
+CoolSys (Mechanical),Commercial Svcs,Ares,2022,10.21,1.2,1.2,1.00,Performing
+Copeland (Climatic),Capital Goods,Ares,2023,10.10,58.0,58.4,1.01,Performing
+DexKo Global,Capital Goods,Ares,2017,9.90,60.0,60.0,1.00,Performing
+Dorado Bidco,Commercial Svcs,Ares,2024,9.08,6.8,6.7,0.99,Performing
+Drogon Bidco,Commercial Svcs,Ares,2023,10.86,0.8,0.8,1.00,Performing
+EIS Legacy Holdco,Capital Goods,Ares,2024,9.30,11.6,11.5,0.99,Performing
+Elevation Services,Commercial Svcs,Ares,2020,11.54,2.6,2.5,0.96,Performing
+Flow Control Group,Capital Goods,Ares,2021,9.50,45.0,45.0,1.00,Performing
+FlyWheel Acquireco,Commercial Svcs,Ares,2023,11.86,5.5,5.4,0.98,Performing
+Generator US Buyer,Capital Goods,Ares,2024,8.42,4.8,4.8,1.00,Performing
+Imperial Dade,Commercial Svcs,Ares,2022,9.50,100.0,100.0,1.00,Performing
+Ioxus Inc,Capital Goods,Ares,2016,0.00,35.0,2.0,0.06,Write-off
+Kings Buyer (Waste),Commercial Svcs,Ares,2023,11.99,16.4,16.2,0.99,Performing
+KPS Global,Capital Goods,Ares,2017,11.44,5.2,5.2,1.00,Performing
+Laboratories Bidco,Commercial Svcs,Ares,2021,12.29,0.6,0.5,0.83,Underperforming
+LJP Purchaser,Commercial Svcs,Ares,2022,10.68,9.6,9.6,1.00,Performing
+Marmic Purchaser,Commercial Svcs,Ares,2022,11.24,3.4,3.3,0.97,Performing
+Microstar Logistics,Capital Goods,Ares,2021,11.83,55.0,50.0,0.91,Underperforming
+Mister Car Wash,Commercial Svcs,Ares,2019,9.00,20.0,20.0,1.00,Performing
+Osmose Utilities,Capital Goods,Ares,2021,11.22,55.3,55.3,1.00,Performing
+Paris US Holdco,Capital Goods,Ares,2022,10.37,2.9,2.8,0.97,Performing
+Pelican Products,Capital Goods,Ares,2021,9.50,60.0,55.0,0.92,Underperforming
+Pritchard Industries,Commercial Svcs,Ares,2021,10.97,67.7,66.3,0.98,Performing
+PSC Group,Commercial Svcs,Ares,2021,10.88,23.5,23.5,1.00,Performing
+Qualus Power,Energy/Svcs,Ares,2023,10.50,162.0,162.1,1.00,Performing
+Rodeo Acquisition,Commercial Svcs,Ares,2021,10.17,1.0,1.0,1.00,Performing
+Saturn Purchaser,Commercial Svcs,Ares,2021,11.91,23.0,23.0,1.00,Performing
+Shermco Intermediate,Commercial Svcs,Ares,2022,10.86,0.1,0.1,1.00,Performing
+Tank Holding Corp,Capital Goods,Ares,2019,10.25,40.0,40.0,1.00,Performing
+The Arcticom Group,Commercial Svcs,Ares,2021,11.78,5.9,5.9,1.00,Performing
+TSS Buyer,Commercial Svcs,Ares,2023,10.23,2.1,2.1,1.00,Performing
+UP Intermediate,Commercial Svcs,Ares,2024,9.58,4.8,4.8,1.00,Performing
+Visual Edge Technology,Commercial Svcs,Ares,2018,13.50,56.4,56.4,1.00,Performing
+VRC Companies,Commercial Svcs,Ares,2022,12.00,5.1,4.9,0.96,Performing
+Wash Encore,Commercial Svcs,Ares,2021,11.44,97.5,97.5,1.00,Performing
+Zinc Buyer (Marmic),Commercial Svcs,Ares,2024,9.08,37.7,37.3,0.99,Performing
+23andMe,Biotech,Hercules,2023,12.90,30.0,30.0,1.00,Performing
+Absolute Software,Software,Hercules,2022,11.00,25.0,25.0,1.00,Performing
+AdvisorEngine,Financial Svcs,Hercules,2020,10.50,15.0,15.0,1.00,Performing
+Aerami Therapeutics,Pharma,Hercules,2022,11.25,7.5,7.5,1.00,Performing
+AgroFresh,Chemicals,Hercules,2020,10.00,40.0,40.0,1.00,Performing
+Albireo Pharma,Pharma,Hercules,2021,10.75,20.0,20.0,1.00,Performing
+Arcus Biosciences,Biotech,Hercules,2024,12.90,150.0,148.0,0.99,Performing
+Armis,Cybersecurity,Hercules,2024,13.75,100.0,100.0,1.00,Performing
+Bicycle Therapeutics,Biotech,Hercules,2020,10.50,30.0,30.0,1.00,Performing
+BridgeBio Pharma,Biotech,Hercules,2019,9.50,75.0,75.0,1.00,Performing
+Chemocentryx,Biotech,Hercules,2018,10.50,50.0,55.0,1.10,Performing
+Civitas Learning,EdTech,Hercules,2021,13.50,15.0,8.0,0.53,Distressed
+Clari,Software,Hercules,2023,13.75,30.0,30.0,1.00,Performing
+Code42 Software,Software,Hercules,2021,10.50,25.0,25.0,1.00,Performing
+Command Alkon,Software,Hercules,2020,11.00,30.0,28.0,0.93,Underperforming
+Couchbase,Software,Hercules,2020,11.50,25.0,25.0,1.00,Performing
+Cycle Pharmaceuticals,Pharma,Hercules,2021,11.00,40.0,40.0,1.00,Performing
+Dashlane,Software,Hercules,2021,11.50,25.0,25.0,1.00,Performing
+Disc Medicine,Biotech,Hercules,2024,13.10,175.0,175.0,1.00,Performing
+Dremio,Software,Hercules,2023,14.25,20.0,20.0,1.00,Performing
+Dura Software,Software,Hercules,2022,12.00,15.0,15.0,1.00,Performing
+Evernote,Software,Hercules,2019,12.00,60.0,60.0,1.00,Performing
+Fuze,Telecom,Hercules,2017,11.00,30.0,25.0,0.83,Underperforming
+Gelesis,Biotech,Hercules,2022,12.50,30.0,5.0,0.17,Distressed
+Harness,Software,Hercules,2024,14.00,90.0,90.0,1.00,Performing
+Impossible Foods,Consumer Food,Hercules,2022,11.00,15.0,15.0,1.00,Performing
+Lithium Americas,Energy,Hercules,2023,13.00,50.0,50.0,1.00,Performing
+LogicSource,Commercial Svcs,Hercules,2022,13.50,35.0,35.0,1.00,Performing
+LookingGlass Cyber,Cybersecurity,Hercules,2022,14.00,12.0,6.0,0.50,Distressed
+Marathon Health,Healthcare,Hercules,2024,13.25,235.0,235.0,1.00,Performing
+ModCloth,Consumer Retail,Hercules,2018,12.50,15.0,5.0,0.33,Distressed
+Neos Therapeutics,Pharma,Hercules,2019,11.50,20.0,15.0,0.75,Underperforming
+Nexthink,Software,Hercules,2021,10.00,40.0,40.0,1.00,Performing
+Oak Street Health,Healthcare,Hercules,2019,10.50,65.0,68.0,1.05,Performing
+Oportun,Financial Svcs,Hercules,2019,11.00,45.0,45.0,1.00,Performing
+Paratek Pharma,Pharma,Hercules,2020,12.00,30.0,30.0,1.00,Performing
+Planet Labs,Aerospace,Hercules,2017,11.50,25.0,25.0,1.00,Performing
+Postmates,Consumer Tech,Hercules,2018,10.50,50.0,52.0,1.04,Performing
+Privia Health,Healthcare,Hercules,2020,10.00,40.0,42.0,1.05,Performing
+Proterra,Industrials,Hercules,2019,11.00,40.0,10.0,0.25,Distressed
+SeatGeek,Consumer Tech,Hercules,2021,12.50,40.0,40.0,1.00,Performing
+Semperis,Cybersecurity,Hercules,2024,13.50,75.0,75.0,1.00,Performing
+Shield AI,Defense Tech,Hercules,2024,14.50,150.0,150.0,1.00,Performing
+Thumbtack,Consumer Tech,Hercules,2021,10.50,50.0,50.0,1.00,Performing
+Transfix,Logistics,Hercules,2022,12.00,35.0,20.0,0.57,Underperforming
+Udacity,EdTech,Hercules,2021,13.25,45.0,45.0,1.00,Performing
+UniQure,Biotech,Hercules,2020,10.00,35.0,35.0,1.00,Performing
+Varsity Tutors,EdTech,Hercules,2022,13.00,25.0,25.0,1.00,Performing
+Xometry,Manufacturing,Hercules,2021,11.00,15.0,15.0,1.00,Performing
+Y-mAbs Therapeutics,Biotech,Hercules,2020,10.50,20.0,20.0,1.00,Performing
+Access Media Holdings,Telecom,MainSt,2014,10.00,16.0,16.0,1.00,Performing
+AMBT Holdings,Manufacturing,MainSt,2018,12.00,12.5,12.5,1.00,Performing
+American Trailer World,Transportation,MainSt,2016,11.00,14.0,14.0,1.00,Performing
+Arcade Beauty,Consumer,MainSt,2019,10.50,10.0,9.5,0.95,Underperforming
+ATS Workholding,Industrials,MainSt,2015,12.00,11.0,11.0,1.00,Performing
+BarFly Ventures,Consumer Svcs,MainSt,2018,12.50,8.0,8.0,1.00,Performing
+Big Name Holdings,Services,MainSt,2017,11.00,15.0,15.0,1.00,Performing
+Boccella Precast,Industrials,MainSt,2016,12.00,10.0,10.0,1.00,Performing
+BrainWorks Software,Software,MainSt,2019,11.00,12.0,12.0,1.00,Performing
+Bridge Capital Solutions,Financials,MainSt,2015,13.00,8.0,8.0,1.00,Performing
+Cafe Brazil,Consumer Food,MainSt,2016,12.00,10.0,10.0,1.00,Performing
+California Splendor,Food,MainSt,2018,11.00,25.0,28.0,1.12,Performing
+Cenveo,Manufacturing,MainSt,2019,10.00,14.0,10.5,0.75,Underperforming
+Centre Technologies,Software,MainSt,2019,12.00,9.0,9.0,1.00,Performing
+Chamberlain Group,Industrials,MainSt,2020,10.00,18.0,18.0,1.00,Performing
+Charps,Energy,MainSt,2018,12.00,14.0,14.0,1.00,Performing
+Cochet Meat,Food,MainSt,2017,12.50,12.0,12.0,1.00,Performing
+Condit Exhibits,Services,MainSt,2019,11.00,8.0,8.0,1.00,Performing
+Construction Supply Grp,Distributors,MainSt,2016,10.50,20.0,20.0,1.00,Performing
+CycleBar,Consumer Svcs,MainSt,2019,11.00,12.0,0.0,0.00,Write-off
+Datacom,Telecom,MainSt,2015,12.00,15.0,15.0,1.00,Performing
+Directworks,Software,MainSt,2017,12.00,8.5,0.5,0.06,Write-off
+Doral Corp,Industrials,MainSt,2015,10.00,15.0,15.0,1.00,Performing
+Eig H,Energy,MainSt,2018,11.50,20.0,15.0,0.75,Underperforming
+Freeport Financial,Financials,MainSt,2015,10.00,14.0,14.0,1.00,Performing
+Galls LLC,Retail,MainSt,2018,11.50,18.5,18.5,1.00,Performing
+Glowpoint,Telecom,MainSt,2014,12.00,10.0,2.0,0.20,Distressed
+GRT Rubber,Industrials,MainSt,2014,11.00,16.0,16.0,1.00,Performing
+Gulf Manufacturing,Industrials,MainSt,2016,12.00,9.0,9.0,1.00,Performing
+Hard Woods,Manufacturing,MainSt,2019,11.50,11.0,11.0,1.00,Performing
+Harrison Gypsum,Materials,MainSt,2015,10.50,22.0,22.0,1.00,Performing
+Hawk Ridge Systems,Software,MainSt,2021,9.50,22.0,22.4,1.02,Performing
+Hawthorne Global,Transportation,MainSt,2014,10.00,30.0,30.0,1.00,Performing
+Hydratec,Industrials,MainSt,2017,11.00,13.0,13.0,1.00,Performing
+IDX Corp,Software,MainSt,2018,10.50,15.0,15.0,1.00,Performing
+J&J Services,Energy,MainSt,2019,12.50,10.0,5.0,0.50,Distressed
+Jensen Jewelers,Retail,MainSt,2016,12.00,8.0,8.0,1.00,Performing
+Joerns Healthcare,Healthcare,MainSt,2015,10.00,18.0,4.0,0.22,Distressed
+Kickhaefer Mfg,Manufacturing,MainSt,2018,11.00,14.0,14.0,1.00,Performing
+LBT Acquisition,Software,MainSt,2020,10.00,12.0,12.0,1.00,Performing
+Meisler Trailer,Transportation,MainSt,2017,11.50,9.0,9.0,1.00,Performing
+Mid-Columbia,Industrials,MainSt,2015,10.00,20.0,20.0,1.00,Performing
+MSC Adviser,Financials,MainSt,2014,8.00,15.0,45.0,3.00,Performing
+NRP Jones,Industrials,MainSt,2016,12.00,11.0,11.0,1.00,Performing
+OnAsset Intelligence,Tech Hardware,MainSt,2019,11.00,10.0,10.0,1.00,Performing
+Pegasus Research,Services,MainSt,2015,11.50,13.0,13.0,1.00,Performing
+Principle Environmental,Services,MainSt,2017,10.50,18.0,18.0,1.00,Performing
+Quality Lease,Energy,MainSt,2018,12.00,15.0,8.0,0.53,Distressed
+Wrangler Topco,Consumer Svcs,Sixth Street,2023,13.13,36.2,36.5,1.01,Performing
+Babylon Finco,Healthcare Tech,Sixth Street,2018,15.03,27.6,0.0,0.00,Write-off
+Kangaroo Bidco,Education,Sixth Street,2023,10.66,30.6,30.6,1.00,Performing
+Homecare Software,Healthcare,Sixth Street,2021,11.06,65.0,65.0,1.00,Performing
+Cordance Operations,Software,Sixth Street,2022,9.19,25.0,25.0,1.00,Performing
+TRP Assets,Energy,Sixth Street,2022,12.50,40.0,40.0,1.00,Performing
+American Achievement,Consumer,Sixth Street,2021,11.00,20.0,15.0,0.75,Underperforming
+CrunchTime Info,Software,Sixth Street,2021,10.50,35.0,35.0,1.00,Performing
+Dye & Durham,Business Svcs,Sixth Street,2024,8.43,1.0,1.0,1.00,Performing
+SMA Technologies,Software,Sixth Street,2022,12.20,54.0,54.0,1.00,Performing
+Crewline Buyer,Business Svcs,Sixth Street,2023,11.11,58.4,58.4,1.00,Performing
+Bed Bath & Beyond,Retail,Sixth Street,2022,14.00,375.0,0.0,0.00,Bankruptcy
+J.C. Penney,Retail,Sixth Street,2020,10.50,200.0,100.0,0.50,Restructured
+Neiman Marcus,Retail,Sixth Street,2019,11.00,150.0,75.0,0.50,Bankruptcy
+Chobani,Consumer Food,Sixth Street,2016,9.50,100.0,100.0,1.00,Performing
+McDermott Int,Energy,Sixth Street,2020,12.00,100.0,50.0,0.50,Restructured
+Ferrellgas,Energy,Sixth Street,2018,10.50,80.0,80.0,1.00,Performing
+SmileDirectClub,Healthcare,Sixth Street,2022,13.50,150.0,10.0,0.07,Bankruptcy
+Stitch Fix,Retail,Sixth Street,2021,9.00,50.0,50.0,1.00,Performing
+Wayfair,Retail,Sixth Street,2020,8.50,200.0,200.0,1.00,Performing
+DSW (Designer Brands),Retail,Sixth Street,2021,9.50,80.0,80.0,1.00,Performing
+Lands End,Retail,Sixth Street,2020,11.00,100.0,100.0,1.00,Performing
+Airbnb,Consumer Tech,Sixth Street,2020,10.00,250.0,275.0,1.10,Exit (IPO)
+DoorDash,Consumer Tech,Sixth Street,2020,10.00,100.0,105.0,1.05,Exit (IPO)
+Spotify,Media,Sixth Street,2016,9.00,200.0,220.0,1.10,Exit (IPO)
+Associa,Commercial Svcs,Blue Owl,2021,10.50,150.0,150.0,1.00,Performing
+Wingspire,Financial Svcs,Blue Owl,2022,11.00,100.0,100.0,1.00,Performing
+PCF Insurance,Insurance,Blue Owl,2021,10.25,120.0,120.0,1.00,Performing
+Inovalon,Healthcare Tech,Blue Owl,2021,10.00,180.0,180.0,1.00,Performing
+Winland Foods,Food & Bev,Blue Owl,2022,10.75,90.0,90.0,1.00,Performing
+Sonnys Enterprises,Industrials,Blue Owl,2020,9.50,85.0,85.0,1.00,Performing
+Weiman Products,Consumer,Blue Owl,2021,9.75,75.0,75.0,1.00,Performing
+Fifth Season,Media,Blue Owl,2022,10.50,60.0,60.0,1.00,Performing
+Better Being Co,Consumer,Blue Owl,2021,10.00,50.0,50.0,1.00,Performing
+Safety Holdings,Insurance,Blue Owl,2022,10.25,150.0,150.0,1.00,Performing
+Kaseya,Software,Blue Owl,2023,10.50,200.0,200.0,1.00,Performing
+Mimecast,Software,Blue Owl,2022,9.75,175.0,175.0,1.00,Performing
+Pine Gate Renewables,Energy,Blue Owl,2022,9.25,110.0,110.0,1.00,Performing
+AmeriLife,Insurance,Blue Owl,2022,10.00,220.0,220.0,1.00,Performing
+Apex Service Partners,Commercial Svcs,Blue Owl,2021,9.75,130.0,130.0,1.00,Performing
+Bazaarvoice,Software,Blue Owl,2018,10.50,140.0,138.0,0.99,Performing
+Benefitfocus,Software,Blue Owl,2020,11.00,80.0,80.0,1.00,Performing
+Wheel Pros,Consumer,Blue Owl,2020,10.50,85.0,45.0,0.53,Distressed
+TIBCO Software,Software,Blue Owl,2014,9.00,100.0,100.0,1.00,Performing
+Pluralsight,Software,Blue Owl,2021,9.50,250.0,125.0,0.50,Distressed
+UKG (Kronos),Software,Blue Owl,2020,9.75,500.0,505.0,1.01,Performing
+Avalara,Software,Blue Owl,2022,10.50,400.0,402.0,1.01,Performing
+Proofpoint,Software,Blue Owl,2021,9.25,350.0,352.0,1.01,Performing
+ConnectWise,Software,Blue Owl,2019,9.50,250.0,245.0,0.98,Performing
+Qlik,Software,Blue Owl,2016,8.75,300.0,310.0,1.03,Performing
+Solera,Software,Blue Owl,2016,9.00,400.0,410.0,1.03,Performing
+Finastra,Software,Blue Owl,2017,9.50,450.0,420.0,0.93,Underperforming
+Epicor,Software,Blue Owl,2020,9.00,350.0,355.0,1.01,Performing
+Diligent,Software,Blue Owl,2021,9.75,200.0,200.0,1.00,Performing
+Insight Software,Software,Blue Owl,2021,10.00,150.0,150.0,1.00,Performing
+Tricentis,Software,Blue Owl,2017,8.50,100.0,102.0,1.02,Performing
+McAfee,Software,Blue Owl,2022,9.75,300.0,305.0,1.02,Performing
+Zendesk,Software,Blue Owl,2022,10.00,200.0,200.0,1.00,Performing
+Citrix Systems,Software,Blue Owl,2022,9.50,400.0,380.0,0.95,Underperforming
+Nielsen,Media,Blue Owl,2022,10.00,250.0,250.0,1.00,Performing
+Modernizing Medicine,Healthcare Tech,Golub,2022,10.00,50.0,50.0,1.00,Performing
+Once For All,Software,Golub,2023,10.30,40.0,40.0,1.00,Performing
+Crumbl Cookies,Food & Bev,Golub,2023,9.80,35.0,35.0,1.00,Performing
+RJW Logistics,Logistics,Golub,2022,10.30,60.0,60.0,1.00,Performing
+MYOB,Software,Golub,2021,11.00,45.0,45.0,1.00,Performing
+Dun & Bradstreet,Business Svcs,Golub,2021,10.80,100.0,100.0,1.00,Performing
+Behavioral Health Grp,Healthcare,Golub,2021,10.60,30.0,30.0,1.00,Performing
+ReliaQuest,Cybersecurity,Golub,2022,11.30,55.0,55.0,1.00,Performing
+Mitratech,Software,Golub,2021,10.30,40.0,40.0,1.00,Performing
+Cyncly,Software,Golub,2022,10.00,38.0,38.0,1.00,Performing
+Nexus Buyer,Software,Golub,2020,9.80,40.0,40.0,1.00,Performing
+Lightstone Holdco,Diversified,Golub,2019,10.50,35.0,34.8,0.99,Performing
+Barracuda Networks,Software,Golub,2022,10.20,45.0,45.0,1.00,Performing
+Magenta Buyer,Software,Golub,2021,9.75,25.0,25.0,1.00,Performing
+AgroFresh,Chemicals,Golub,2020,10.00,30.0,30.0,1.00,Performing
+Aptean,Software,Golub,2020,9.50,80.0,80.0,1.00,Performing
+Riskonnect,Software,Golub,2021,10.00,40.0,40.0,1.00,Performing
+MRI Software,Software,Golub,2020,9.50,50.0,50.0,1.00,Performing
+Diligent,Software,Golub,2021,9.75,60.0,60.0,1.00,Performing
+Ellie Mae,Software,Golub,2019,9.50,55.0,55.0,1.00,Performing
+Gigamon,Software,Golub,2021,10.00,40.0,40.0,1.00,Performing
+Hyland Software,Software,Golub,2024,10.00,50.0,50.0,1.00,Performing
+Imprivata,Healthcare Tech,Golub,2020,10.00,35.0,35.0,1.00,Performing
+Lithium Tech,Industrials,Golub,2021,10.50,25.0,25.0,1.00,Performing
+Planview,Software,Golub,2020,9.50,45.0,45.0,1.00,Performing
+Legends (Stadiums),Consumer Svcs,Oaktree,2024,10.30,31.0,31.0,1.00,Performing
+Thrasio,Consumer Goods,Oaktree,2021,12.50,100.0,55.0,0.55,Restructuring
+Bazaarvoice,Software,Oaktree,2018,10.90,240.0,238.3,0.99,Performing
+Byjus,EdTech,Oaktree,2021,13.00,120.0,40.0,0.33,Litigation
+Riverbed Tech,Software,Oaktree,2015,12.00,80.0,40.0,0.50,Restructured
+Boardriders,Consumer,Oaktree,2018,13.00,90.0,45.0,0.50,Distressed
+Wheel Pros,Consumer,Oaktree,2018,11.00,50.0,25.0,0.50,Distressed
+Toys R Us,Retail,Bain Capital,2005,9.50,500.0,0.0,0.00,Bankruptcy
+iHeartMedia,Media,Bain Capital,2008,10.00,400.0,100.0,0.25,Restructured
+Dunkin Brands,Consumer Food,Bain Capital,2020,8.50,300.0,350.0,1.17,Exit (M&A)
+Burlington Stores,Retail,Bain Capital,2006,9.00,200.0,600.0,3.00,Exit (IPO)
+Guitar Center,Retail,Bain Capital,2007,11.00,250.0,50.0,0.20,Restructured
+Staples,Retail,Bain Capital,2017,9.50,400.0,400.0,1.00,Performing
+Virgin Voyages,Consumer Svcs,Bain Capital,2015,10.50,150.0,150.0,1.00,Performing
+Warner Music Grp,Media,Bain Capital,2004,9.00,300.0,450.0,1.50,Exit (IPO)
+Canada Goose,Consumer,Bain Capital,2013,10.00,100.0,300.0,3.00,Exit (IPO)
+BMC Software,Software,Bain Capital,2013,9.50,250.0,250.0,1.00,Performing
+Aveanna Healthcare,Healthcare,Bain Capital,2017,10.00,100.0,100.0,1.00,Performing
+Apex Tool Grp,Industrials,Bain Capital,2010,10.50,200.0,200.0,1.00,Performing
+CentralSquare,Software,Bain Capital,2018,10.00,200.0,198.0,0.99,Performing
+Rocket Software,Software,Bain Capital,2018,9.50,250.0,248.0,0.99,Performing
+Waystar,Software,Bain Capital,2019,9.25,300.0,310.0,1.03,Performing
+Cerevel Therapeutics,Biotech,Bain Capital,2018,0.00,150.0,400.0,2.66,Exit (M&A)
+1WorldSync,Software,Blue Owl,2021,10.50,85.0,85.0,1.00,Performing
+Acloudear,Software,Blue Owl,2022,10.25,40.0,40.0,1.00,Performing
+ActiveCampaign,Software,Blue Owl,2021,9.75,120.0,120.0,1.00,Performing
+Ada Health,Healthcare Tech,Blue Owl,2022,10.00,30.0,30.0,1.00,Performing
+AdTheorent,Advertising,Blue Owl,2021,10.50,45.0,42.0,0.93,Underperforming
+AlertMedia,Software,Blue Owl,2021,10.00,55.0,55.0,1.00,Performing
+Alloy Software,Software,Blue Owl,2022,10.25,25.0,25.0,1.00,Performing
+Alpine IQ,Software,Blue Owl,2023,11.00,35.0,35.0,1.00,Performing
+Amify,Commercial Svcs,Blue Owl,2021,11.50,20.0,15.0,0.75,Underperforming
+Appfire,Software,Blue Owl,2021,9.75,150.0,150.0,1.00,Performing
+Applied Systems,Software,Blue Owl,2018,9.00,200.0,200.0,1.00,Performing
+Arctic Wolf,Cybersecurity,Blue Owl,2022,10.50,100.0,100.0,1.00,Performing
+Asurint,Commercial Svcs,Blue Owl,2021,10.25,60.0,60.0,1.00,Performing
+Automattic (WordPress),Software,Blue Owl,2020,9.50,150.0,150.0,1.00,Performing
+AvePoint,Software,Blue Owl,2021,9.75,80.0,80.0,1.00,Performing
+Banyan Software,Software,Blue Owl,2023,10.50,50.0,50.0,1.00,Performing
+BigTime Software,Software,Blue Owl,2022,10.25,45.0,45.0,1.00,Performing
+BitSight,Cybersecurity,Blue Owl,2021,10.00,90.0,90.0,1.00,Performing
+Blackline,Software,Blue Owl,2019,9.25,180.0,180.0,1.00,Performing
+BlueCat Networks,Software,Blue Owl,2020,10.00,75.0,75.0,1.00,Performing
+Board International,Software,Blue Owl,2022,10.50,65.0,65.0,1.00,Performing
+Bombora,Software,Blue Owl,2021,10.25,50.0,50.0,1.00,Performing
+Botify,Software,Blue Owl,2021,10.75,30.0,30.0,1.00,Performing
+Braincube,Software,Blue Owl,2023,11.00,25.0,25.0,1.00,Performing
+Brightly Software,Software,Blue Owl,2019,9.50,140.0,140.0,1.00,Performing
+Built Technologies,Software,Blue Owl,2022,10.50,85.0,85.0,1.00,Performing
+Caldweel,Software,Blue Owl,2021,10.00,40.0,40.0,1.00,Performing
+Calero-MDSL,Telecom,Blue Owl,2020,10.25,110.0,110.0,1.00,Performing
+CaptivateIQ,Software,Blue Owl,2022,10.50,40.0,40.0,1.00,Performing
+Carrot Fertility,Healthcare Tech,Blue Owl,2023,10.75,55.0,55.0,1.00,Performing
+Carta,Financial Tech,Blue Owl,2021,9.50,150.0,150.0,1.00,Performing
+Cast & Crew,Media,Blue Owl,2019,9.00,200.0,200.0,1.00,Performing
+Celonis,Software,Blue Owl,2021,9.25,250.0,250.0,1.00,Performing
+Centrify,Cybersecurity,Blue Owl,2021,10.00,120.0,120.0,1.00,Performing
+Checkmarx,Software,Blue Owl,2020,10.25,160.0,140.0,0.88,Underperforming
+Cision,Media,Blue Owl,2020,10.50,220.0,200.0,0.91,Underperforming
+CivicPlus,Software,Blue Owl,2021,10.00,85.0,85.0,1.00,Performing
+Clio,Software,Blue Owl,2022,9.75,130.0,130.0,1.00,Performing
+Cohesity,Software,Blue Owl,2021,9.50,180.0,180.0,1.00,Performing
+Collibra,Software,Blue Owl,2022,10.00,110.0,110.0,1.00,Performing
+Commvault,Software,Blue Owl,2020,9.25,200.0,200.0,1.00,Performing
+ComplianceQuest,Software,Blue Owl,2022,10.50,60.0,60.0,1.00,Performing
+Conga,Software,Blue Owl,2020,10.00,300.0,300.0,1.00,Performing
+Contentsquare,Software,Blue Owl,2022,10.25,140.0,140.0,1.00,Performing
+Copado,Software,Blue Owl,2021,10.50,95.0,95.0,1.00,Performing
+Corel (Alludo),Software,Blue Owl,2019,9.50,350.0,350.0,1.00,Performing
+Cornerstone OnDemand,Software,Blue Owl,2021,9.75,450.0,440.0,0.98,Performing
+CrossBorder Solutions,Software,Blue Owl,2021,11.00,75.0,40.0,0.53,Distressed
+Cybereason,Cybersecurity,Blue Owl,2021,10.50,120.0,60.0,0.50,Distressed
+DataRobot,Software,Blue Owl,2021,10.00,150.0,145.0,0.97,Performing
+Absolute Dental,Healthcare,Ares,2016,11.58,15.6,15.6,1.00,Performing
+Accommodations Plus,Commercial Svcs,Ares,2021,10.50,4.1,4.1,1.00,Performing
+AIM Acquisition,Commercial Svcs,Ares,2023,11.00,1.8,1.8,1.00,Performing
+Allied Universal,Commercial Svcs,Ares,2019,9.00,250.0,250.0,1.00,Performing
+Alta Equipment,Industrials,Ares,2020,10.00,65.0,65.0,1.00,Performing
+American Seafoods,Food & Bev,Ares,2017,11.50,120.0,100.0,0.83,Underperforming
+AmeriMark,Consumer,Ares,2018,12.00,40.0,5.0,0.13,Distressed
+Apex Service Partners,Commercial Svcs,Ares,2023,9.75,148.5,144.8,0.98,Performing
+Appriss Health,Healthcare Tech,Ares,2021,9.50,75.0,75.0,1.00,Performing
+Aragorn Parent (ARS),Consumer Svcs,Ares,2020,12.97,5.9,5.9,1.00,Performing
+Archway Marketing,Commercial Svcs,Ares,2019,11.00,45.0,20.0,0.44,Distressed
+Aventiv Tech,Telecom,Ares,2022,10.50,9.1,7.0,0.77,Underperforming
+Baldwin Risk,Insurance,Ares,2021,9.25,120.0,120.0,1.00,Performing
+Belfor Holdings,Commercial Svcs,Ares,2019,10.10,5.1,5.1,1.00,Performing
+BlackBrush Oil,Energy,Ares,2018,13.00,85.0,40.0,0.47,Distressed
+Blue Canyon,Energy,Ares,2021,11.50,50.0,50.0,1.00,Performing
+Blue Ocean,Transportation,Ares,2020,10.50,30.0,30.0,1.00,Performing
+Brand Industrial,Commercial Svcs,Ares,2017,10.96,27.6,27.6,1.00,Performing
+Brush Creek,Energy,Ares,2019,12.50,60.0,30.0,0.50,Distressed
+Calendar Holdings,Consumer,Ares,2020,11.00,25.0,25.0,1.00,Performing
+Capstone Logistics,Commercial Svcs,Ares,2020,10.21,60.2,60.2,1.00,Performing
+Cast & Crew,Media,Ares,2019,9.00,150.0,150.0,1.00,Performing
+CCS-CMGC,Healthcare,Ares,2018,12.54,5.3,0.8,0.15,Distressed
+Center for Autism,Healthcare,Ares,2018,11.50,9.5,0.0,0.00,Write-off
+CF AHP,Healthcare,Ares,2022,10.00,40.0,40.0,1.00,Performing
+Chesapeake Energy,Energy,Ares,2017,9.00,200.0,100.0,0.50,Restructured
+Chariot Buyer,Tech Hardware,Ares,2021,12.21,135.5,134.1,0.99,Performing
+CIBT Holdings,Commercial Svcs,Ares,2018,10.50,80.0,70.0,0.88,Underperforming
+Clearwater Analytics,Software,Ares,2021,9.50,60.0,60.0,1.00,Performing
+Command Alkon,Software,Ares,2020,10.50,45.0,40.0,0.89,Underperforming
+Comprehensive EyeCare,Healthcare,Ares,2018,12.11,2.2,2.0,0.91,Underperforming
+Convergint,Commercial Svcs,Ares,2021,9.25,180.0,180.0,1.00,Performing
+CoolSys,Commercial Svcs,Ares,2022,10.21,1.2,1.2,1.00,Performing
+Cooper's Hawk,Consumer Food,Ares,2019,10.00,55.0,55.0,1.00,Performing
+Copeland,Capital Goods,Ares,2023,10.10,58.0,58.4,1.01,Performing
+CoreTrust,Commercial Svcs,Ares,2020,11.00,35.0,35.0,1.00,Performing
+Craneware,Healthcare Tech,Ares,2021,9.50,40.0,40.0,1.00,Performing
+Cross Country Healthcare,Healthcare,Ares,2020,10.00,50.0,50.0,1.00,Performing
+Crown CT Parent,Healthcare,Ares,2022,15.11,110.6,110.6,1.00,Performing
+CST Buyer,Financial Svcs,Ares,2021,9.46,0.5,0.5,1.00,Performing
+Dataminr,Software,Ares,2022,11.00,35.0,35.0,1.00,Performing
+DCA Investment,Healthcare,Ares,2019,10.50,65.0,65.0,1.00,Performing
+DecoPac,Consumer,Ares,2021,9.86,171.8,171.8,1.00,Performing
+Dent Wizard,Consumer Svcs,Ares,2020,10.50,90.0,90.0,1.00,Performing
+DexKo Global,Capital Goods,Ares,2017,9.90,60.0,60.0,1.00,Performing
+Drayer Physical Therapy,Healthcare,Ares,2018,10.00,55.0,55.0,1.00,Performing
+Drillinginfo,Energy Tech,Ares,2018,9.75,55.0,55.0,1.00,Performing
+Driven Brands,Consumer Svcs,Ares,2019,9.00,120.0,120.0,1.00,Performing
+DuBois Chemicals,Chemicals,Ares,2019,10.00,85.0,85.0,1.00,Performing
+DynaVox,Healthcare Tech,Ares,2018,10.50,40.0,40.0,1.00,Performing
+AbacusNext,Software,Golub,2021,10.00,40.0,40.0,1.00,Performing
+Accruent,Software,Golub,2020,9.50,120.0,120.0,1.00,Performing
+Aclaris,Pharma,Golub,2022,10.50,30.0,30.0,1.00,Performing
+Acumatica,Software,Golub,2021,10.00,60.0,60.0,1.00,Performing
+Advarra,Healthcare,Golub,2022,10.00,100.0,100.0,1.00,Performing
+AffiniPay,Software,Golub,2022,10.25,55.0,55.0,1.00,Performing
+AgroFresh,Chemicals,Golub,2020,10.00,30.0,30.0,1.00,Performing
+Alegeus,Healthcare Tech,Golub,2021,9.75,70.0,70.0,1.00,Performing
+Allvue,Financial Tech,Golub,2021,10.00,90.0,90.0,1.00,Performing
+Alsana,Healthcare,Golub,2020,11.00,25.0,20.0,0.80,Underperforming
+Amplifi,Software,Golub,2022,10.50,35.0,35.0,1.00,Performing
+Antylia Scientific,Healthcare,Golub,2021,10.00,80.0,80.0,1.00,Performing
+Apex Tool Group,Industrials,Golub,2020,10.50,110.0,105.0,0.95,Underperforming
+Appriss,Software,Golub,2021,9.50,140.0,140.0,1.00,Performing
+Aptean,Software,Golub,2020,9.50,200.0,200.0,1.00,Performing
+Arcoro,Software,Golub,2021,10.50,40.0,40.0,1.00,Performing
+Assembly,Software,Golub,2022,10.00,50.0,50.0,1.00,Performing
+Avalara,Software,Golub,2022,10.50,150.0,150.0,1.00,Performing
+Avetta,Software,Golub,2021,10.00,65.0,65.0,1.00,Performing
+Bazaarvoice,Software,Golub,2018,10.50,100.0,99.0,0.99,Performing
+Behavioral Health Grp,Healthcare,Golub,2021,10.60,30.0,30.0,1.00,Performing
+Benefitfocus,Software,Golub,2020,11.00,60.0,60.0,1.00,Performing
+BetterCloud,Software,Golub,2022,10.50,35.0,35.0,1.00,Performing
+BeyondTrust,Cybersecurity,Golub,2021,9.50,180.0,180.0,1.00,Performing
+BGF Industries,Industrials,Golub,2019,11.00,20.0,15.0,0.75,Underperforming
+Bluefin Payment,Financial Tech,Golub,2021,10.50,45.0,45.0,1.00,Performing
+Boardriders,Consumer,Oaktree,2018,13.00,90.0,45.0,0.50,Distressed
+Bombora,Software,Golub,2021,10.25,30.0,30.0,1.00,Performing
+Bounteous,Software,Golub,2022,10.00,55.0,55.0,1.00,Performing
+BrandMaker,Software,Golub,2021,10.50,40.0,40.0,1.00,Performing
+Brightly,Software,Golub,2019,9.50,110.0,110.0,1.00,Performing
+Burt's Bees,Consumer,Golub,2018,9.00,80.0,80.0,1.00,Performing
+Byju's,EdTech,Oaktree,2021,13.00,120.0,40.0,0.33,Litigation
+Calendar Holdings,Consumer,Golub,2020,11.00,20.0,20.0,1.00,Performing
+Calero,Telecom,Golub,2020,10.25,85.0,85.0,1.00,Performing
+Cambium Learning,EdTech,Golub,2019,10.00,160.0,160.0,1.00,Performing
+Cardinal Health,Healthcare,Golub,2018,9.00,200.0,200.0,1.00,Performing
+Carestream,Healthcare,Golub,2019,12.00,100.0,60.0,0.60,Distressed
+Caris Life Sciences,Healthcare,Golub,2021,11.00,90.0,90.0,1.00,Performing
+Cenveo,Manufacturing,Oaktree,2019,10.00,14.0,10.0,0.71,Underperforming
+Cerevel,Biotech,Golub,2020,10.50,40.0,40.0,1.00,Performing
+Chartis Group,Healthcare,Golub,2021,10.00,75.0,75.0,1.00,Performing
+Checkmarx,Software,Golub,2020,10.25,120.0,105.0,0.88,Underperforming
+Cinemark,Media,Oaktree,2020,11.00,150.0,150.0,1.00,Performing
+Cineworld,Media,Oaktree,2019,10.50,200.0,0.0,0.00,Bankruptcy
+Circana (IRI),Services,Golub,2022,9.75,130.0,130.0,1.00,Performing
+Citrix,Software,Golub,2022,9.50,250.0,235.0,0.94,Underperforming
+Civitas,EdTech,Oaktree,2021,13.50,15.0,8.0,0.53,Distressed
+Clari,Software,Golub,2023,13.75,20.0,20.0,1.00,Performing
+Clio,Software,Golub,2022,9.75,100.0,100.0,1.00,Performing
+LogicMonitor,Software,Hercules,2021,11.00,35.0,35.0,1.00,Performing
+UserTesting,Software,Hercules,2020,10.50,25.0,25.0,1.00,Performing
+Sprinklr,Software,Hercules,2020,10.00,40.0,40.0,1.00,Performing
+Couchbase,Software,Hercules,2020,11.50,30.0,30.0,1.00,Performing
+Impossible Foods,Food,Hercules,2022,11.00,15.0,15.0,1.00,Performing
+Minted,Consumer,Hercules,2021,12.00,20.0,18.0,0.90,Underperforming
+Rent the Runway,Consumer,Hercules,2019,11.50,50.0,50.0,1.00,Performing
+Wheels Up,Consumer Svcs,Hercules,2021,12.50,60.0,30.0,0.50,Distressed
+23andMe,Biotech,Hercules,2023,12.90,30.0,30.0,1.00,Performing
+Udacity,EdTech,Hercules,2021,13.25,45.0,45.0,1.00,Performing
+Planet Labs,Aerospace,Hercules,2017,11.50,25.0,25.0,1.00,Performing
+Rocket Lab,Aerospace,Hercules,2020,10.50,35.0,35.0,1.00,Performing
+Jobcase,Software,Hercules,2021,11.00,30.0,30.0,1.00,Performing
+Privia Health,Healthcare,Hercules,2020,10.00,40.0,40.0,1.00,Performing
+Oak Street,Healthcare,Hercules,2019,10.50,65.0,68.0,1.05,Performing
+One Medical,Healthcare,Hercules,2018,9.50,50.0,50.0,1.00,Performing
+Nextdoor,Consumer Tech,Hercules,2019,10.00,40.0,40.0,1.00,Performing
+Houzz,Consumer Tech,Hercules,2018,10.50,60.0,60.0,1.00,Performing
+Thumbtack,Consumer Tech,Hercules,2021,10.50,50.0,50.0,1.00,Performing
+OfferUp,Consumer Tech,Hercules,2020,11.00,35.0,35.0,1.00,Performing
+SeatGeek,Consumer Tech,Hercules,2021,12.50,40.0,40.0,1.00,Performing
+Varsity Tutors,EdTech,Hercules,2022,13.00,25.0,25.0,1.00,Performing
+Course Hero,EdTech,Hercules,2021,10.50,30.0,30.0,1.00,Performing
+Quizlet,EdTech,Hercules,2020,10.00,25.0,25.0,1.00,Performing
+MasterClass,EdTech,Hercules,2021,10.50,40.0,40.0,1.00,Performing
+Udemy,EdTech,Hercules,2020,10.00,50.0,50.0,1.00,Performing
+Skillshare,EdTech,Hercules,2021,11.00,20.0,20.0,1.00,Performing
+Outschool,EdTech,Hercules,2021,10.50,15.0,15.0,1.00,Performing
+Duolingo,EdTech,Hercules,2019,9.50,30.0,30.0,1.00,Performing
+Discord,Consumer Tech,Hercules,2020,10.00,50.0,50.0,1.00,Performing
+Reddit,Consumer Tech,Hercules,2019,9.50,60.0,60.0,1.00,Performing
+Twitch,Consumer Tech,Hercules,2014,10.00,20.0,20.0,1.00,Performing
+Lyft,Consumer Tech,Hercules,2016,9.00,100.0,100.0,1.00,Performing
+Uber,Consumer Tech,Hercules,2016,8.50,300.0,300.0,1.00,Performing
+Postmates,Consumer Tech,Hercules,2018,10.50,50.0,52.0,1.04,Performing
+DoorDash,Consumer Tech,Hercules,2020,10.00,100.0,100.0,1.00,Performing
+Instacart,Consumer Tech,Hercules,2019,9.50,80.0,80.0,1.00,Performing
+Impossible,Food,Hercules,2022,11.00,15.0,15.0,1.00,Performing
+Beyond Meat,Food,Hercules,2018,10.50,40.0,45.0,1.12,Performing
+Ripple,Financial Tech,Hercules,2020,10.00,50.0,50.0,1.00,Performing
+Coinbase,Financial Tech,Hercules,2019,9.50,60.0,60.0,1.00,Performing
+Robinhood,Financial Tech,Hercules,2020,10.00,80.0,80.0,1.00,Performing
+Stripe,Financial Tech,Hercules,2018,9.00,100.0,100.0,1.00,Performing
+Plaid,Financial Tech,Hercules,2019,9.50,50.0,50.0,1.00,Performing
+Brex,Financial Tech,Hercules,2020,10.00,60.0,60.0,1.00,Performing
+Carta,Financial Tech,Hercules,2021,9.50,150.0,150.0,1.00,Performing
+Gusto,Software,Hercules,2019,9.50,75.0,75.0,1.00,Performing
+Zenefits,Software,Hercules,2015,11.00,40.0,20.0,0.50,Distressed
+Justworks,Software,Hercules,2020,10.00,45.0,45.0,1.00,Performing
+Trinet,Software,Hercules,2014,9.00,50.0,50.0,1.00,Performing
+Advanced Lighting,Manufacturing,FS KKR,2018,11.50,40.0,40.0,1.00,Performing
+Adventure Landing,Consumer Svcs,FS KKR,2019,12.00,15.0,5.0,0.33,Distressed
+Albireo Energy,Commercial Svcs,FS KKR,2019,10.50,55.0,55.0,1.00,Performing
+Alliant Holdings,Insurance,FS KKR,2018,9.00,120.0,120.0,1.00,Performing
+American Achievement,Consumer,FS KKR,2020,11.00,60.0,45.0,0.75,Underperforming
+American Seafoods,Food,FS KKR,2017,10.00,85.0,70.0,0.82,Underperforming
+AMN Healthcare,Healthcare,FS KKR,2019,9.50,100.0,100.0,1.00,Performing
+Ancestry.com,Consumer Tech,FS KKR,2020,8.50,150.0,150.0,1.00,Performing
+Apptio,Software,FS KKR,2019,10.00,75.0,75.0,1.00,Performing
+Archway Marketing,Commercial Svcs,FS KKR,2018,11.50,30.0,10.0,0.33,Distressed
+Ardonagh Group,Insurance,FS KKR,2020,9.75,110.0,110.0,1.00,Performing
+Ascend Learning,EdTech,FS KKR,2017,10.00,90.0,90.0,1.00,Performing
+Belk,Retail,FS KKR,2015,9.50,150.0,50.0,0.33,Restructured
+Bilo Holdings,Retail,FS KKR,2014,9.00,100.0,0.0,0.00,Bankruptcy
+BlackBrush Oil,Energy,FS KKR,2018,13.00,60.0,25.0,0.42,Distressed
+Brazos Delaware,Energy,FS KKR,2019,11.00,50.0,50.0,1.00,Performing
+Caledon (MacDonald),Transportation,FS KKR,2017,10.50,40.0,40.0,1.00,Performing
+Capstone Logistics,Services,FS KKR,2020,10.25,80.0,80.0,1.00,Performing
+CareerBuilder,Software,FS KKR,2017,11.50,120.0,60.0,0.50,Restructured
+Centric Brands,Consumer,FS KKR,2020,10.00,200.0,200.0,1.00,Performing
+Cloudera,Software,FS KKR,2021,9.50,150.0,150.0,1.00,Performing
+Comply365,Software,FS KKR,2021,10.00,35.0,35.0,1.00,Performing
+Cvent,Software,FS KKR,2016,9.50,80.0,80.0,1.00,Performing
+Deltek,Software,FS KKR,2016,9.00,100.0,100.0,1.00,Performing
+DigiCert,Cybersecurity,FS KKR,2019,9.50,200.0,200.0,1.00,Performing
+DiscoverOrg (ZoomInfo),Software,FS KKR,2018,9.00,150.0,150.0,1.00,Performing
+Dynatrace,Software,FS KKR,2015,9.00,80.0,80.0,1.00,Performing
+Eagleview,Software,FS KKR,2018,10.00,95.0,95.0,1.00,Performing
+Epicor,Software,FS KKR,2020,9.25,250.0,250.0,1.00,Performing
+Exact Software,Software,FS KKR,2019,9.50,60.0,60.0,1.00,Performing
+Fivestars,Software,FS KKR,2020,11.00,25.0,25.0,1.00,Performing
+Global Jet Capital,Financials,FS KKR,2018,10.50,100.0,100.0,1.00,Performing
+Global Medical Response,Healthcare,FS KKR,2022,10.00,150.0,150.0,1.00,Performing
+Heartland Dental,Healthcare,FS KKR,2018,9.50,200.0,200.0,1.00,Performing
+Home Depot Supply,Industrials,FS KKR,2017,8.50,120.0,120.0,1.00,Performing
+Hyland Software,Software,FS KKR,2024,10.00,100.0,98.0,0.98,Performing
+Idera,Software,FS KKR,2017,9.50,70.0,70.0,1.00,Performing
+Kaseya,Software,FS KKR,2019,9.00,120.0,120.0,1.00,Performing
+LogMeIn (GoTo),Software,FS KKR,2020,9.50,180.0,110.0,0.61,Distressed
+Magenta Buyer (McAfee),Software,FS KKR,2022,9.75,250.0,250.0,1.00,Performing
+Mavenir,Telecom,FS KKR,2020,10.50,80.0,80.0,1.00,Performing
+Miami Beach Med,Healthcare,FS KKR,2019,11.00,30.0,30.0,1.00,Performing
+Ministry Brands,Software,FS KKR,2021,10.00,100.0,98.0,0.98,Performing
+Misys (Finastra),Software,FS KKR,2017,9.50,300.0,280.0,0.93,Underperforming
+Mylan,Pharma,FS KKR,2018,9.00,100.0,100.0,1.00,Performing
+Nielsen,Media,FS KKR,2023,10.00,150.0,150.0,1.00,Performing
+Peraton,Defense,FS KKR,2021,9.50,180.0,180.0,1.00,Performing
+PetVet Care,Healthcare,FS KKR,2018,10.00,120.0,120.0,1.00,Performing
+National Property REIT,Real Estate,Prospect,2019,11.50,400.0,400.0,1.00,Performing
+First Tower Finance,Consumer Fin,Prospect,2018,13.00,250.0,250.0,1.00,Performing
+Valley Electric,Utilities,Prospect,2017,10.50,50.0,50.0,1.00,Performing
+PGX Holdings,Financials,Prospect,2019,12.00,100.0,40.0,0.40,Distressed
+Town & Country,Real Estate,Prospect,2021,11.00,80.0,80.0,1.00,Performing
+Credit Central,Consumer Fin,Prospect,2020,12.50,60.0,60.0,1.00,Performing
+InterDent,Healthcare,Prospect,2016,14.00,100.0,20.0,0.20,Restructured
+Pacific World,Consumer,Prospect,2018,11.00,80.0,0.0,0.00,Write-off
+United Sporting,Consumer,Prospect,2015,12.00,120.0,0.0,0.00,Bankruptcy
+Spartan Energy,Energy,Prospect,2017,10.50,30.0,30.0,1.00,Performing
+CP Energy,Energy,Prospect,2016,11.00,50.0,10.0,0.20,Distressed
+Freedom Marine,Transportation,Prospect,2015,12.00,40.0,40.0,1.00,Performing
+Generational Equity,Financials,Prospect,2018,10.00,20.0,20.0,1.00,Performing
+MSTI Holdings,Telecom,Prospect,2017,11.50,30.0,30.0,1.00,Performing
+RMP Energy,Energy,Prospect,2019,13.00,25.0,25.0,1.00,Performing
+Universal Turbine,Aerospace,Prospect,2018,10.50,45.0,45.0,1.00,Performing
+USES Corp,Industrials,Prospect,2016,12.00,40.0,10.0,0.25,Distressed
+Venio LLC,Financials,Prospect,2019,11.00,35.0,35.0,1.00,Performing
+Voya CLO,Structured Credit,Prospect,2020,15.00,50.0,50.0,1.00,Performing
+Halcyon Loan Adv,Structured Credit,Prospect,2019,14.50,40.0,40.0,1.00,Performing
+Jefferson Mill,Real Estate,Prospect,2018,11.00,20.0,20.0,1.00,Performing
+Centric Brands,Consumer,Prospect,2020,10.50,50.0,50.0,1.00,Performing
+Dunn Paper,Manufacturing,Prospect,2019,11.50,30.0,15.0,0.50,Underperforming
+EIG Investors,Energy,Prospect,2017,10.00,40.0,40.0,1.00,Performing
+Engine Group,Media,Prospect,2018,11.00,35.0,35.0,1.00,Performing
+Fleetwash,Services,Prospect,2019,10.50,40.0,40.0,1.00,Performing
+Hark's Theatres,Media,Prospect,2020,12.00,50.0,50.0,1.00,Performing
+K&N Parent,Automotive,Prospect,2021,11.00,45.0,45.0,1.00,Performing
+LDiscovery,Services,Prospect,2018,10.50,30.0,30.0,1.00,Performing
+Matrixx Initiatives,Pharma,Prospect,2017,11.00,60.0,60.0,1.00,Performing
+Ansira Holdings,Advertising,Goldman,2020,10.00,40.0,40.0,1.00,Performing
+BTS Consolidated,Software,Goldman,2021,9.50,30.0,30.0,1.00,Performing
+Confluent,Software,Goldman,2021,9.00,50.0,50.0,1.00,Performing
+Datadog,Software,Goldman,2019,8.50,100.0,100.0,1.00,Performing
+DecoPac,Consumer,Goldman,2021,9.75,50.0,50.0,1.00,Performing
+Doxim,Software,Goldman,2020,10.00,60.0,60.0,1.00,Performing
+Drillinginfo,Energy,Goldman,2018,9.75,40.0,40.0,1.00,Performing
+Dynatrace,Software,Goldman,2017,9.00,70.0,70.0,1.00,Performing
+E2open,Software,Goldman,2019,9.50,80.0,80.0,1.00,Performing
+ECI Software,Software,Goldman,2020,9.75,90.0,90.0,1.00,Performing
+Enverus,Software,Goldman,2019,9.75,100.0,100.0,1.00,Performing
+Global TelLink,Telecom,Goldman,2018,10.50,50.0,45.0,0.90,Underperforming
+Greenway Health,Healthcare,Goldman,2019,10.00,60.0,55.0,0.92,Underperforming
+iCIMS,Software,Goldman,2020,9.50,75.0,75.0,1.00,Performing
+Infoblox,Software,Goldman,2020,9.50,100.0,100.0,1.00,Performing
+Ipreo,Financial Tech,Goldman,2018,9.00,80.0,80.0,1.00,Performing
+J.D. Power,Services,Goldman,2019,9.50,110.0,110.0,1.00,Performing
+Litera,Software,Goldman,2021,10.00,50.0,50.0,1.00,Performing
+Majesco,Software,Goldman,2020,10.25,40.0,40.0,1.00,Performing
+Navicure (Waystar),Software,Goldman,2018,9.50,90.0,90.0,1.00,Performing
+Newscycle,Software,Goldman,2019,10.50,30.0,30.0,1.00,Performing
+Omnitracs,Software,Goldman,2017,9.75,60.0,60.0,1.00,Performing
+Park Place Tech,Services,Goldman,2019,10.00,85.0,85.0,1.00,Performing
+PayScale,Software,Goldman,2020,10.50,35.0,35.0,1.00,Performing
+Ping Identity,Cybersecurity,Goldman,2019,9.50,70.0,70.0,1.00,Performing
+Planview,Software,Goldman,2020,9.50,65.0,65.0,1.00,Performing
+PowerPlan,Software,Goldman,2018,9.75,50.0,50.0,1.00,Performing
+Project Alpha (Qlik),Software,Goldman,2017,9.00,100.0,100.0,1.00,Performing
+Rackspace,Tech,Goldman,2016,10.00,150.0,100.0,0.67,Underperforming
+Guidehouse,Professional Svcs,Blackstone,2022,11.11,305.0,303.6,1.00,Performing
+Medallia,Software,Blackstone,2021,11.45,360.0,358.9,1.00,Performing
+Westland Insurance,Insurance,Blackstone,2022,11.39,160.0,159.4,1.00,Performing
+Snoopy Bidco,Healthcare,Blackstone,2021,10.50,335.0,335.0,1.00,Performing
+Cambium Learning,Education,Blackstone,2019,10.75,282.5,282.5,1.00,Performing
+Corfin Holdings,Aerospace,Blackstone,2020,11.00,263.0,262.9,1.00,Performing
+Refinitiv,Financial Svcs,Blackstone,2018,8.50,500.0,510.0,1.02,Performing
+Stamps.com,Software,Blackstone,2021,10.00,250.0,250.0,1.00,Performing
+Liftoff Mobile,Consumer Tech,Blackstone,2021,10.25,150.0,150.0,1.00,Performing
+Inovalon,Healthcare Tech,Blackstone,2021,9.75,300.0,300.0,1.00,Performing
+Mandiant,Cybersecurity,Blackstone,2020,9.50,200.0,200.0,1.00,Performing
+UKG (Kronos),Software,Blackstone,2020,9.75,500.0,505.0,1.01,Performing
+Zendesk,Software,Blackstone,2022,10.00,400.0,400.0,1.00,Performing
+Mimecast,Software,Blackstone,2022,9.75,200.0,200.0,1.00,Performing
+Proofpoint,Software,Blackstone,2021,9.25,350.0,352.0,1.01,Performing
+ConnectWise,Software,Blackstone,2019,9.50,250.0,245.0,0.98,Performing
+Qlik,Software,Blackstone,2016,8.75,300.0,310.0,1.03,Performing
+Solera,Software,Blackstone,2016,9.00,400.0,410.0,1.03,Performing
+Epicor,Software,Blackstone,2020,9.00,350.0,355.0,1.01,Performing
+Diligent,Software,Blackstone,2021,9.75,200.0,200.0,1.00,Performing
+Insight Software,Software,Blackstone,2021,10.00,150.0,150.0,1.00,Performing
+Tricentis,Software,Blackstone,2017,8.50,100.0,102.0,1.02,Performing
+Kaseya,Software,Blackstone,2019,9.00,120.0,122.0,1.02,Performing
+McAfee,Software,Blackstone,2022,9.75,300.0,305.0,1.02,Performing
+Citrix Systems,Software,Blackstone,2022,9.50,400.0,380.0,0.95,Underperforming
+Nielsen,Media,Blackstone,2022,10.00,250.0,250.0,1.00,Performing
+Ancestry.com,Consumer Tech,Blackstone,2020,8.50,400.0,405.0,1.01,Performing
+Waystar,Software,Blackstone,2019,9.25,300.0,310.0,1.03,Performing
+Rocket Software,Software,Blackstone,2018,9.50,250.0,248.0,0.99,Performing
+athenahealth,Healthcare,Blackstone,2022,9.00,500.0,505.0,1.01,Performing
+Veritas,Software,Blackstone,2016,8.50,400.0,380.0,0.95,Underperforming
+GoTo (LogMeIn),Software,Blackstone,2020,9.50,250.0,150.0,0.60,Distressed
+Quest Software,Software,Blackstone,2021,10.00,300.0,290.0,0.97,Performing
+SonicWall,Software,Blackstone,2016,10.50,150.0,150.0,1.00,Performing
+Barracuda,Software,Blackstone,2022,10.25,200.0,200.0,1.00,Performing
+Optiv,Cybersecurity,Blackstone,2017,10.00,250.0,240.0,0.96,Performing
+Sedgwick,Insurance,Blackstone,2018,8.50,400.0,410.0,1.03,Performing
+Hub International,Insurance,Blackstone,2013,8.00,350.0,360.0,1.03,Performing
+USI Insurance,Insurance,Blackstone,2017,8.50,300.0,305.0,1.02,Performing
+AssuredPartners,Insurance,Blackstone,2019,9.00,250.0,252.0,1.01,Performing
+Acrisure,Insurance,Blackstone,2016,9.50,300.0,300.0,1.00,Performing
+Alliant,Insurance,Blackstone,2015,9.00,200.0,205.0,1.03,Performing
+AmWINS,Insurance,Blackstone,2016,8.50,150.0,155.0,1.03,Performing
+Aview Capital,Software,New Mountain,2022,10.50,25.0,25.0,1.00,Performing
+Benevis,Healthcare,New Mountain,2018,11.00,40.0,10.0,0.25,Distressed
+Edmentum,EdTech,New Mountain,2020,10.00,50.0,50.0,1.00,Performing
+Finvi,Software,New Mountain,2021,10.25,45.0,45.0,1.00,Performing
+Integro,Insurance,New Mountain,2019,10.00,60.0,60.0,1.00,Performing
+Permian Prod,Energy,New Mountain,2018,12.00,30.0,5.0,0.17,Distressed
+Tenawa Resource,Energy,New Mountain,2017,11.50,20.0,20.0,1.00,Performing
+UniTek Global,Telecom,New Mountain,2015,12.00,15.0,5.0,0.33,Restructured
+Western Dental,Healthcare,New Mountain,2018,10.50,80.0,80.0,1.00,Performing
